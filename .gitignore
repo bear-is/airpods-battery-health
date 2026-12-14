@@ -1,0 +1,14 @@
+build/
+__pycache__/
+.DS_Store
+Resources/icon.iconset/
+# Never commit captures, records or Apple firmware: they hold serial numbers or are Apple's files.
+*.pcap
+*.pklg
+*.tar.gz
+*.MTIC
+*.uarp
+*.log
+captures/
+records/
+firmware/

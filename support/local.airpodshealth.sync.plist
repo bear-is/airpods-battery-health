@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>local.airpodshealth.sync</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/sh</string>
+    <string>/Library/Application Support/AirPodsHealth/sync.sh</string>
+  </array>
+  <key>RunAtLoad</key><true/>
+  <key>StartInterval</key><integer>300</integer>
+  <key>WatchPaths</key>
+  <array>
+    <string>/var/db/accessoryupdater/uarpd/sysdiagnose/assets/metrics/com.apple.Bluetooth.AccessoryBatteryHealthV4Metric</string>
+    <string>/var/db/accessoryupdater/uarpd/sysdiagnose/assets/metrics/com.apple.Bluetooth.AccessoryCase.healthV3Metric</string>
+  </array>
+  <key>ThrottleInterval</key><integer>30</integer>
+  <key>Nice</key><integer>10</integer>
+</dict>
+</plist>
